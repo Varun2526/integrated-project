@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fund Transfer - SafePay</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .nav-pills .nav-link {
+            color: var(--text-muted);
+            font-weight: 500;
+            padding: 0.75rem 1rem;
+            border-radius: var(--radius-md);
+            margin-bottom: 0.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .nav-pills .nav-link:hover {
+            color: var(--primary-color);
+            background-color: rgba(var(--bs-light-rgb), 1);
+        }
+
+        .nav-pills .nav-link.active {
+            background-color: rgba(6, 182, 212, 0.1);
+            color: var(--accent-color);
+        } 
+        @media (min-width: 768px) {
+            .sidebar {
+                min-height: 100vh;
+                border-right: 1px solid var(--border-color);
+            }
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+   
+          
+            
+           
+                   
+
+                            <!-- Alert Placeholder -->
+                            <div id="transferAlert" class="alert d-none" role="alert"></div>
+
+                            <form id="transferForm" novalidate>
+                                <div class="mb-3">
+                                    <label class="form-label">Recipient Account Number</label>
+                                    <input type="text" id="recipientAccount" class="form-control">
+                                    <div class="form-text">Enter a 10-digit account number.</div>
+                                </div>
+
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Amount</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text fw-bold">$</span>
+                                            <input type="number" id="amount" class="form-control">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Bank Name</label>
+                                        <select class="form-select">
+                                            <option selected>Select Bank</option>
+                                            <option>State Bank of India</option>
+                                            <option>Bank of Baroda</option>
+                                            <option>ICICI Bank</option>
+                                            <option>Axis Bank</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">Transfer Funds</button>
+                            </form>
+                        </div>
+                    
+    <!-- Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
